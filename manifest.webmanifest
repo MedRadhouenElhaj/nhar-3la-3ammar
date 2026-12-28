@@ -1,0 +1,4 @@
+{"name": "Nhar 3la 3ammar", "short_name": "3ammar", "start_url": "./", "scope": "./", "display": "fullscreen", "orientation": "landscape",
+"background_color": "#0a0d14", "theme_color": "#0a0d14", "icons": [
+{"src": "index.apple-touch-icon.png", "sizes": "180x180", "type": "image/png"},
+{"src": "index.icon.png", "sizes": "1024x1024", "type": "image/png"}]}
